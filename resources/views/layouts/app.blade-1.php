@@ -111,31 +111,31 @@
                                 </div>
                                 <ul class="list-area">
                                     <li>
-                                        <a href="about.html">
+                                        <a href="{{ route('about') }}">
                                             <i class="fa-solid fa-angles-right"></i>
                                             About US
                                         </a>
                                     </li>
                                     <li>
-                                        <a href="contact.html">
+                                        <a href="{{ route('contact') }}">
                                             <i class="fa-solid fa-angles-right"></i>
                                            Contact
                                         </a>
                                     </li>
                                     <li>
-                                        <a href="contact.html">
+                                        <a href="{{ route('contact') }}">
                                             <i class="fa-solid fa-angles-right"></i>
                                             Gallery
                                         </a>
                                     </li>
                                     <li>
-                                        <a href="faq.html">
+                                        <a href="{{ route('about') }}">
                                             <i class="fa-solid fa-angles-right"></i>
                                             FAQ
                                         </a>
                                     </li>
                                     <li>
-                                        <a href="news-details.html">
+                                        <a href="{{ route('projects.index') }}">
                                             <i class="fa-solid fa-angles-right"></i>
                                             Blog
                                         </a>
@@ -150,25 +150,25 @@
                                 </div>
                                 <ul class="list-area">
                                     <li>
-                                        <a href="volounteer-details.html">
+                                        <a href="{{ route('internships.index') }}">
                                             <i class="fa-solid fa-angles-right"></i>
                                             Volunteers
                                         </a>
                                     </li>
                                     <li>
-                                        <a href="project-details.html">
+                                        <a href="{{ route('projects.index') }}">
                                             <i class="fa-solid fa-angles-right"></i>
                                            Project
                                         </a>
                                     </li>
                                     <li>
-                                        <a href="event-details.html">
+                                        <a href="{{ route('projects.index') }}">
                                             <i class="fa-solid fa-angles-right"></i>
                                             Event
                                         </a>
                                     </li>
                                     <li>
-                                        <a href="project-details.html">
+                                        <a href="{{ route('projects.index') }}">
                                             <i class="fa-solid fa-angles-right"></i>
                                             Causes
                                         </a>
@@ -183,25 +183,25 @@
                                 </div>
                                 <ul class="list-area">
                                     <li>
-                                        <a href="donation-details.html">
+                                        <a href="{{ route('projects.index') }}">
                                             <i class="fa-solid fa-angles-right"></i>
                                             Domination
                                         </a>
                                     </li>
                                     <li>
-                                        <a href="news.html">
+                                        <a href="{{ route('projects.index') }}">
                                             <i class="fa-solid fa-angles-right"></i>
                                            Forums
                                         </a>
                                     </li>
                                     <li>
-                                        <a href="faq.html">
+                                        <a href="{{ route('about') }}">
                                             <i class="fa-solid fa-angles-right"></i>
                                             Faq
                                         </a>
                                     </li>
                                     <li>
-                                        <a href="contact.html">
+                                        <a href="{{ route('contact') }}">
                                             <i class="fa-solid fa-angles-right"></i>
                                             Support Policy
                                         </a>
@@ -248,13 +248,13 @@
                         </p>
                         <ul class="footer-bottom-list">
                             <li>
-                                <a href="faq.html">Faq</a>
+                                <a href="{{ route('about') }}">Faq</a>
                             </li>
                             <li>
-                                <a href="contact.html">Careers</a>
+                                <a href="{{ route('contact') }}">Careers</a>
                             </li>
                             <li>
-                                <a href="contact.html">Contact</a>
+                                <a href="{{ route('contact') }}">Contact</a>
                             </li>
                         </ul>
                     </div>

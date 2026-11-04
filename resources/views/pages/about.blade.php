@@ -202,7 +202,7 @@
 
     {{-- FAQ Section: each question given its own distinct answer instead of
          the vendor's single repeated line across all five. --}}
-    <section class="faq-section section-padding fix">
+    <section id="faq" class="faq-section section-padding fix">
         <div class="container">
             <div class="faq-wrapper">
                 <div class="row g-4 align-items-center">

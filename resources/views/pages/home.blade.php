@@ -32,8 +32,8 @@
                                                 Charity not only helps to reduce suffering but also fosters a sense of unity and shared responsibility in difference in someone's life.
                                                </p>
                                                 <div class="hero-button" data-animation="fadeInUp" data-delay="1.5s">
-                                                    <a href="contact.html" class="theme-btn">Join With Us <i class="fa-solid fa-arrow-right-long"></i></a>
-                                                    <a href="about.html" class="theme-btn border-btn">Read More <i class="fa-solid fa-arrow-right-long"></i></a>
+                                                    <a href="{{ route('contact') }}" class="theme-btn">Join With Us <i class="fa-solid fa-arrow-right-long"></i></a>
+                                                    <a href="{{ route('about') }}" class="theme-btn border-btn">Read More <i class="fa-solid fa-arrow-right-long"></i></a>
                                                 </div>
                                             </div>
                                         </div>
@@ -60,8 +60,8 @@
                                                 Charity not only helps to reduce suffering but also fosters a sense of unity and shared responsibility in difference in someone's life.
                                                </p>
                                                 <div class="hero-button" data-animation="fadeInUp" data-delay="1.5s">
-                                                    <a href="contact.html" class="theme-btn">Join With Us <i class="fa-solid fa-arrow-right-long"></i></a>
-                                                    <a href="about.html" class="theme-btn border-btn">Read More <i class="fa-solid fa-arrow-right-long"></i></a>
+                                                    <a href="{{ route('contact') }}" class="theme-btn">Join With Us <i class="fa-solid fa-arrow-right-long"></i></a>
+                                                    <a href="{{ route('about') }}" class="theme-btn border-btn">Read More <i class="fa-solid fa-arrow-right-long"></i></a>
                                                 </div>
                                             </div>
                                         </div>
@@ -88,8 +88,8 @@
                                                 Charity not only helps to reduce suffering but also fosters a sense of unity and shared responsibility in difference in someone's life.
                                                </p>
                                                 <div class="hero-button" data-animation="fadeInUp" data-delay="1.5s">
-                                                    <a href="contact.html" class="theme-btn">Join With Us <i class="fa-solid fa-arrow-right-long"></i></a>
-                                                    <a href="about.html" class="theme-btn border-btn">Read More <i class="fa-solid fa-arrow-right-long"></i></a>
+                                                    <a href="{{ route('contact') }}" class="theme-btn">Join With Us <i class="fa-solid fa-arrow-right-long"></i></a>
+                                                    <a href="{{ route('about') }}" class="theme-btn border-btn">Read More <i class="fa-solid fa-arrow-right-long"></i></a>
                                                 </div>
                                             </div>
                                         </div>
@@ -140,7 +140,7 @@
                                     </div>
                                 </div>
                                 <div class="about-bottom wow fadeInUp" data-wow-delay=".3s">
-                                     <a href="about.html" class="theme-btn">More About Us <i class="fa-solid fa-arrow-right-long"></i></a>
+                                     <a href="{{ route('about') }}" class="theme-btn">More About Us <i class="fa-solid fa-arrow-right-long"></i></a>
                                      <div class="info-item">
                                         <div class="client-image">
                                             <img src="{{ asset('assets/img/home-1/about/client.png') }}" alt="img">
@@ -195,12 +195,12 @@
                                 </div>
                                 <div class="content">
                                     <h3>
-                                        <a href="project-details.html">Healthy Foods</a>
+                                        <a href="{{ route('projects.index') }}">Healthy Foods</a>
                                     </h3>
                                     <p>
                                         Looking for a restaurant that serves delicious, beautifully presented dishes with impeccable service, look no further.
                                     </p>
-                                    <a href="project-details.html" class="theme-btn">Learn More <i class="fa-solid fa-arrow-right-long"></i></a>
+                                    <a href="{{ route('projects.index') }}" class="theme-btn">Learn More <i class="fa-solid fa-arrow-right-long"></i></a>
                                 </div>
                             </div>
                         </div>
@@ -211,12 +211,12 @@
                                 </div>
                                 <div class="content">
                                     <h3>
-                                        <a href="project-details.html">Education</a>
+                                        <a href="{{ route('projects.index') }}">Education</a>
                                     </h3>
                                     <p>
                                         Looking for a restaurant that serves delicious, beautifully presented dishes with impeccable service, look no further.
                                     </p>
-                                    <a href="project-details.html" class="theme-btn">Learn More <i class="fa-solid fa-arrow-right-long"></i></a>
+                                    <a href="{{ route('projects.index') }}" class="theme-btn">Learn More <i class="fa-solid fa-arrow-right-long"></i></a>
                                 </div>
                             </div>
                         </div>
@@ -227,12 +227,12 @@
                                 </div>
                                 <div class="content">
                                     <h3>
-                                        <a href="project-details.html">Medical Help</a>
+                                        <a href="{{ route('projects.index') }}">Medical Help</a>
                                     </h3>
                                     <p>
                                         Looking for a restaurant that serves delicious, beautifully presented dishes with impeccable service, look no further.
                                     </p>
-                                    <a href="project-details.html" class="theme-btn">Learn More <i class="fa-solid fa-arrow-right-long"></i></a>
+                                    <a href="{{ route('projects.index') }}" class="theme-btn">Learn More <i class="fa-solid fa-arrow-right-long"></i></a>
                                 </div>
                             </div>
                         </div>
@@ -254,7 +254,7 @@
                             <span>S</span>ee You Impact Transparent <br> Donation Causes
                         </h2>
                     </div>
-                    <a href="donation.html" class="theme-btn">Learn More <i class="fa-solid fa-arrow-right-long"></i></a>
+                    <a href="{{ route('projects.index') }}" class="theme-btn">Learn More <i class="fa-solid fa-arrow-right-long"></i></a>
                 </div>
                 <div class="donation-wrapper">
                     <div class="row">
@@ -268,7 +268,7 @@
                                 </div>
                                 <div class="donation-content">
                                     <h4>
-                                        <a href="donation-details.html">Give African Children a Good Education</a>
+                                        <a href="{{ route('projects.index') }}">Give African Children a Good Education</a>
                                     </h4>
                                     <p>
                                         Looking for a restaurant that serves delicious, beautifully presented dishes with impeccable service.
@@ -286,7 +286,7 @@
                                         <span>Raised:</span> $500,000
                                         </li>
                                     </ul>
-                                    <a href="donation-details.html" class="theme-btn">Donte Now <i class="fa-solid fa-arrow-right-long"></i></a>
+                                    <a href="{{ route('projects.index') }}" class="theme-btn">Donte Now <i class="fa-solid fa-arrow-right-long"></i></a>
                                 </div>
                             </div>
                         </div>
@@ -300,7 +300,7 @@
                                 </div>
                                 <div class="donation-content">
                                     <h4>
-                                        <a href="donation-details.html">Support Learning, Inspire Hope in Africa</a>
+                                        <a href="{{ route('projects.index') }}">Support Learning, Inspire Hope in Africa</a>
                                     </h4>
                                     <p>
                                         Looking for a restaurant that serves delicious, beautifully presented dishes with impeccable service.
@@ -318,7 +318,7 @@
                                         <span>Raised:</span> $500,000
                                         </li>
                                     </ul>
-                                    <a href="donation-details.html" class="theme-btn style-2">Donte Now  <i class="fa-solid fa-arrow-right-long"></i></a>
+                                    <a href="{{ route('projects.index') }}" class="theme-btn style-2">Donte Now  <i class="fa-solid fa-arrow-right-long"></i></a>
                                 </div>
                             </div>
                         </div>
@@ -332,7 +332,7 @@
                                 </div>
                                 <div class="donation-content">
                                     <h4>
-                                        <a href="donation-details.html">Building Bright Futures With Every Lesson</a>
+                                        <a href="{{ route('projects.index') }}">Building Bright Futures With Every Lesson</a>
                                     </h4>
                                     <p>
                                         Looking for a restaurant that serves delicious, beautifully presented dishes with impeccable service.
@@ -350,7 +350,7 @@
                                         <span>Raised:</span> $500,000
                                         </li>
                                     </ul>
-                                    <a href="donation-details.html" class="theme-btn style-3">Donte Now  <i class="fa-solid fa-arrow-right-long"></i></a>
+                                    <a href="{{ route('projects.index') }}" class="theme-btn style-3">Donte Now  <i class="fa-solid fa-arrow-right-long"></i></a>
                                 </div>
                             </div>
                         </div>
@@ -364,7 +364,7 @@
                                 </div>
                                 <div class="donation-content">
                                     <h4>
-                                        <a href="donation-details.html">Help Children Dream Bigger With Education</a>
+                                        <a href="{{ route('projects.index') }}">Help Children Dream Bigger With Education</a>
                                     </h4>
                                     <p>
                                         Looking for a restaurant that serves delicious, beautifully presented dishes with impeccable service.
@@ -382,7 +382,7 @@
                                         <span>Raised:</span> $500,000
                                         </li>
                                     </ul>
-                                    <a href="donation-details.html" class="theme-btn style-4">Donte Now <i class="fa-solid fa-arrow-right-long"></i></a>
+                                    <a href="{{ route('projects.index') }}" class="theme-btn style-4">Donte Now <i class="fa-solid fa-arrow-right-long"></i></a>
                                 </div>
                             </div>
                         </div>
@@ -413,11 +413,11 @@
                                 <div class="project-content">
                                     <div class="content">
                                         <h3>
-                                            <a href="project-details.html">Child Educations</a>
+                                            <a href="{{ route('projects.index') }}">Child Educations</a>
                                         </h3>
                                         <h5>Charity & Funding</h5>
                                     </div>
-                                    <a href="project-details.html" class="arrow-icon"><i class="fa-solid fa-arrow-right-long"></i></a>
+                                    <a href="{{ route('projects.index') }}" class="arrow-icon"><i class="fa-solid fa-arrow-right-long"></i></a>
                                 </div>
                             </div>
                         </div>
@@ -432,11 +432,11 @@
                                 <div class="project-content">
                                     <div class="content">
                                         <h3>
-                                            <a href="project-details.html">Child Educations</a>
+                                            <a href="{{ route('projects.index') }}">Child Educations</a>
                                         </h3>
                                         <h5>Charity & Funding</h5>
                                     </div>
-                                    <a href="project-details.html" class="arrow-icon"><i class="fa-solid fa-arrow-right-long"></i></a>
+                                    <a href="{{ route('projects.index') }}" class="arrow-icon"><i class="fa-solid fa-arrow-right-long"></i></a>
                                 </div>
                             </div>
                         </div>
@@ -451,11 +451,11 @@
                                 <div class="project-content">
                                     <div class="content">
                                         <h3>
-                                            <a href="project-details.html">Child Educations</a>
+                                            <a href="{{ route('projects.index') }}">Child Educations</a>
                                         </h3>
                                         <h5>Charity & Funding</h5>
                                     </div>
-                                    <a href="project-details.html" class="arrow-icon"><i class="fa-solid fa-arrow-right-long"></i></a>
+                                    <a href="{{ route('projects.index') }}" class="arrow-icon"><i class="fa-solid fa-arrow-right-long"></i></a>
                                 </div>
                             </div>
                         </div>
@@ -474,11 +474,11 @@
                                 <div class="project-content style-2">
                                     <div class="content">
                                         <h3>
-                                            <a href="project-details.html">Child Educations</a>
+                                            <a href="{{ route('projects.index') }}">Child Educations</a>
                                         </h3>
                                         <h5>Charity & Funding</h5>
                                     </div>
-                                    <a href="project-details.html" class="arrow-icon"><i class="fa-solid fa-arrow-right-long"></i></a>
+                                    <a href="{{ route('projects.index') }}" class="arrow-icon"><i class="fa-solid fa-arrow-right-long"></i></a>
                                 </div>
                             </div>
                         </div>
@@ -493,11 +493,11 @@
                                 <div class="project-content style-2">
                                     <div class="content">
                                         <h3>
-                                            <a href="project-details.html">Child Educations</a>
+                                            <a href="{{ route('projects.index') }}">Child Educations</a>
                                         </h3>
                                         <h5>Charity & Funding</h5>
                                     </div>
-                                    <a href="project-details.html" class="arrow-icon"><i class="fa-solid fa-arrow-right-long"></i></a>
+                                    <a href="{{ route('projects.index') }}" class="arrow-icon"><i class="fa-solid fa-arrow-right-long"></i></a>
                                 </div>
                             </div>
                         </div>
@@ -512,11 +512,11 @@
                                 <div class="project-content style-2">
                                     <div class="content">
                                         <h3>
-                                            <a href="project-details.html">Child Educations</a>
+                                            <a href="{{ route('projects.index') }}">Child Educations</a>
                                         </h3>
                                         <h5>Charity & Funding</h5>
                                     </div>
-                                    <a href="project-details.html" class="arrow-icon"><i class="fa-solid fa-arrow-right-long"></i></a>
+                                    <a href="{{ route('projects.index') }}" class="arrow-icon"><i class="fa-solid fa-arrow-right-long"></i></a>
                                 </div>
                             </div>
                         </div>
@@ -542,7 +542,7 @@
                             </div>
                             <div class="team-content">
                                 <h5>
-                                    <a href="volounteer-details.html">Darrell Steward</a>
+                                    <a href="{{ route('internships.index') }}">Darrell Steward</a>
                                 </h5>
                                 <p>Software Developer</p>
                                 <div class="social-icon">
@@ -561,7 +561,7 @@
                             </div>
                             <div class="team-content">
                                 <h5>
-                                    <a href="volounteer-details.html">Courtney Henry</a>
+                                    <a href="{{ route('internships.index') }}">Courtney Henry</a>
                                 </h5>
                                 <p>Software Developer</p>
                                 <div class="social-icon">
@@ -580,7 +580,7 @@
                             </div>
                             <div class="team-content">
                                 <h5>
-                                    <a href="volounteer-details.html">Annette Black</a>
+                                    <a href="{{ route('internships.index') }}">Annette Black</a>
                                 </h5>
                                 <p>Software Developer</p>
                                 <div class="social-icon">
@@ -599,7 +599,7 @@
                             </div>
                             <div class="team-content">
                                 <h5>
-                                    <a href="volounteer-details.html">Kristin Watson</a>
+                                    <a href="{{ route('internships.index') }}">Kristin Watson</a>
                                 </h5>
                                 <p>Software Developer</p>
                                 <div class="social-icon">
@@ -930,11 +930,11 @@
                                     </li>
                                 </ul>
                                 <h4>
-                                    <a href="news-details.html">
+                                    <a href="{{ route('projects.index') }}">
                                         How Education Can Transform a Child’s Future.
                                     </a>
                                 </h4>
-                                <a href="news-details.html" class="link-btn">Read More <i class="fa-solid fa-arrow-right-long"></i></a>
+                                <a href="{{ route('projects.index') }}" class="link-btn">Read More <i class="fa-solid fa-arrow-right-long"></i></a>
                             </div>
                         </div>
                     </div>
@@ -964,11 +964,11 @@
                                     </li>
                                 </ul>
                                 <h4>
-                                    <a href="news-details.html">
+                                    <a href="{{ route('projects.index') }}">
                                         How Education Can Transform a Child’s Future.
                                     </a>
                                 </h4>
-                                <a href="news-details.html" class="link-btn">Read More <i class="fa-solid fa-arrow-right-long"></i></a>
+                                <a href="{{ route('projects.index') }}" class="link-btn">Read More <i class="fa-solid fa-arrow-right-long"></i></a>
                             </div>
                         </div>
                     </div>
@@ -998,11 +998,11 @@
                                     </li>
                                 </ul>
                                 <h4>
-                                    <a href="news-details.html">
+                                    <a href="{{ route('projects.index') }}">
                                         How Education Can Transform a Child’s Future.
                                     </a>
                                 </h4>
-                                <a href="news-details.html" class="link-btn">Read More <i class="fa-solid fa-arrow-right-long"></i></a>
+                                <a href="{{ route('projects.index') }}" class="link-btn">Read More <i class="fa-solid fa-arrow-right-long"></i></a>
                             </div>
                         </div>
                     </div>
@@ -1034,7 +1034,7 @@
                                     Charity not only helps to reduce suffering but also fosters a sense of unity and shared responsibility in society It reminds us of the can make it.
                                 </p>
                                 <div class="contact-item wow fadeInUp" data-wow-delay=".5s">
-                                    <a href="contact.html" class="theme-btn">Explore More <i class="fa-solid fa-arrow-right-long"></i></a>
+                                    <a href="{{ route('contact') }}" class="theme-btn">Explore More <i class="fa-solid fa-arrow-right-long"></i></a>
                                     <h6>
                                         <span>Call :</span>
                                         <a href="tel: +123 876 234">+123 876 234</a>

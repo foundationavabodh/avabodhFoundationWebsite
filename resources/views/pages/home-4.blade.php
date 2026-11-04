@@ -4,30 +4,15 @@
 
     @push('styles')
         <style>
-            /* index-4's About section overlays a second photo on top of the
-               main one, pre-cut into a pointed "arrow"/banner shape with a
-               thin white border around it -- that shape lives inside the
-               original vendor PNG's own transparency mask (main.css has no
-               clip-path rule for .about-image-2 at all: position only,
-               border-radius: 0). We don't have that source file, so this
-               approximates the same pointed silhouette with a CSS clip-path
-               polygon on our own substitute photo instead, framed in white
-               to match the look, and grayscaled to match the monochrome
-               treatment used across the rest of the page. */
-            .about-wrapper-3 .about-image .about-image-2 {
-                background-color: #fff;
-                padding: 8px;
-                clip-path: polygon(0 0, 78% 0, 100% 50%, 78% 100%, 0 100%);
-                -webkit-clip-path: polygon(0 0, 78% 0, 100% 50%, 78% 100%, 0 100%);
-            }
-            .about-wrapper-3 .about-image .about-image-2 img {
+            /* About section picture: one pre-composed collage (a large photo with a
+               smaller pointed "arrow" inset), replacing the template's three separate
+               stock layers. The JPG has a white background, so it's multiplied into the
+               section so no white box shows against the page background. */
+            .about-wrapper-3 .about-collage img {
                 display: block;
                 width: 100%;
-                height: 100%;
-                object-fit: cover;
-                filter: grayscale(100%);
-                clip-path: polygon(0 0, 78% 0, 100% 50%, 78% 100%, 0 100%);
-                -webkit-clip-path: polygon(0 0, 78% 0, 100% 50%, 78% 100%, 0 100%);
+                height: auto;
+                mix-blend-mode: multiply;
             }
 
             /* Color-legend follow-up: give each repeating icon/card group on
@@ -331,7 +316,7 @@
                                 </div>
                             </div>
                             <div class="about-button-item wow fadeInUp" data-wow-delay=".5s">
-                                <a href="about.html" class="theme-btn">More About Us <i class="fa-solid fa-arrow-right-long"></i></a>
+                                <a href="{{ route('about') }}" class="theme-btn">More About Us <i class="fa-solid fa-arrow-right-long"></i></a>
                                 <div class="info-item">
                                     <div class="client-image">
                                         <img src="{{ asset('assets/img/home-2/client-1.png') }}" alt="img">
@@ -345,20 +330,10 @@
                         </div>
                     </div>
                     <div class="col-lg-6">
-                        <div class="about-image">
-                            <img src="{{ asset('assets/img/home-2/about/02.jpg') }}" alt="img" class="wow img-custom-anim-right" data-wow-duration="1.3s" data-wow-delay="0.3s">
-                            <div class="circle-image">
-                                <img src="{{ asset('assets/img/home-2/cta/circle.png') }}" alt="img">
-                                <a href="https://www.youtube.com/watch?v=Cn4G2lZ_g2I" class="video-btn video-popup">
-                                    <i class="fa-solid fa-play"></i>
-                                </a>
-                            </div>
-                            <div class="shape">
-                                <img src="{{ asset('assets/img/home-1/about/shape.png') }}" alt="img">
-                            </div>
-                            <div class="about-image-2">
-                                <img src="{{ asset('assets/img/home-2/about/01.jpg') }}" alt="img">
-                            </div>
+                        <div class="about-collage wow fadeInUp" data-wow-delay=".3s">
+                            <img src="{{ asset('assets/img/home-2/about/about-partnership.jpg') }}"
+                                 alt="Avabodh Foundation volunteers, NGO partners and community members working together"
+                                 loading="lazy">
                         </div>
                     </div>
                 </div>
@@ -658,7 +633,7 @@
                                 bottlenecks for community organizations&mdash;enabling them to
                                 focus entirely on their mission.
                             </p>
-                            <a href="about.html" class="theme-btn wow fadeInUp" data-wow-delay=".5s">Explore Our Impact Portfolio <i class="fa-solid fa-arrow-right-long"></i></a>
+                            <a href="{{ route('about') }}" class="theme-btn wow fadeInUp" data-wow-delay=".5s">Explore Our Impact Portfolio <i class="fa-solid fa-arrow-right-long"></i></a>
                         </div>
                     </div>
                     <div class="col-lg-6">
@@ -721,7 +696,7 @@
                                 </a>
                             </div>
                             <div class="content-box float-bob-y">
-                                <a href="about.html" class="arrow-icon"><i class="fa-solid fa-arrow-right-long"></i></a>
+                                <a href="{{ route('about') }}" class="arrow-icon"><i class="fa-solid fa-arrow-right-long"></i></a>
                                 <h6>
                                     Join Our Community <br> Of Supporters
                                 </h6>
@@ -812,14 +787,14 @@
                         </div>
                         <div class="donation-content">
                             <h5>
-                                <a href="donation-details.html">1. Identify &amp; Align</a>
+                                <a href="{{ route('ngo') }}">1. Identify &amp; Align</a>
                             </h5>
                             <p>
                                 We assess pressing community needs and align corporate CSR goals
                                 with verified grassroots NGO programs and higher education
                                 institutions.
                             </p>
-                            <a href="donation-details.html" class="link-btn">Learn More <i class="fa-solid fa-arrow-right-long"></i></a>
+                            <a href="{{ route('ngo') }}" class="link-btn">Learn More <i class="fa-solid fa-arrow-right-long"></i></a>
                         </div>
                     </div>
                 </div>
@@ -827,14 +802,14 @@
                     <div class="donation-card-items-3">
                         <div class="donation-content style-2">
                             <h5>
-                                <a href="donation-details.html">2. Mobilize &amp; Execute</a>
+                                <a href="{{ route('internships.index') }}">2. Mobilize &amp; Execute</a>
                             </h5>
                             <p>
                                 We deploy skilled student intern cohorts, field volunteers, and
                                 strategic resources to implement on-the-ground campaigns and
                                 technology support.
                             </p>
-                            <a href="donation-details.html" class="link-btn">Learn More <i class="fa-solid fa-arrow-right-long"></i></a>
+                            <a href="{{ route('internships.index') }}" class="link-btn">Learn More <i class="fa-solid fa-arrow-right-long"></i></a>
                         </div>
                         <div class="donation-image">
                             <img src="{{ asset('assets/img/home-1/donation/02.jpg') }}" alt="img">
@@ -860,13 +835,13 @@
                         </div>
                         <div class="donation-content">
                             <h5>
-                                <a href="donation-details.html">3. Measure &amp; Sustain</a>
+                                <a href="{{ route('projects.index') }}">3. Measure &amp; Sustain</a>
                             </h5>
                             <p>
                                 Every initiative is audited with transparent field documentation,
                                 measurable outcomes, and ongoing community-led capacity building.
                             </p>
-                            <a href="donation-details.html" class="link-btn">Learn More <i class="fa-solid fa-arrow-right-long"></i></a>
+                            <a href="{{ route('projects.index') }}" class="link-btn">Learn More <i class="fa-solid fa-arrow-right-long"></i></a>
                         </div>
                     </div>
                 </div>
@@ -1042,12 +1017,12 @@
                                 </li>
                             </ul>
                             <h4>
-                                <a href="news-details.html">
+                                <a href="{{ route('projects.index') }}">
                                     Channeling Youth Energy into Social Action: Anti-Drug Awareness at RBI Chowk
                                 </a>
                             </h4>
                             <p>Avabodh Foundation mobilizes youth and partners with local traffic police to drive street-level narcotics awareness and community counseling.</p>
-                            <a href="news-details.html" class="theme-btn">Read Full Coverage <i class="fa-solid fa-arrow-right-long"></i></a>
+                            <a href="{{ route('projects.index') }}" class="theme-btn">Read Full Coverage <i class="fa-solid fa-arrow-right-long"></i></a>
                         </div>
                     </div>
                 </div>
@@ -1074,12 +1049,12 @@
                                 </li>
                             </ul>
                             <h4>
-                                <a href="news-details.html">
+                                <a href="{{ route('projects.index') }}">
                                     Empowering 300 NMC School Students with Comprehensive Learning Kits
                                 </a>
                             </h4>
                             <p>Eliminating out-of-pocket learning costs by distributing durable school bags and academic supplies to primary and secondary students across Nagpur.</p>
-                            <a href="news-details.html" class="theme-btn">Read Impact Story <i class="fa-solid fa-arrow-right-long"></i></a>
+                            <a href="{{ route('projects.index') }}" class="theme-btn">Read Impact Story <i class="fa-solid fa-arrow-right-long"></i></a>
                         </div>
                     </div>
                 </div>
@@ -1106,12 +1081,12 @@
                                 </li>
                             </ul>
                             <h4>
-                                <a href="news-details.html">
+                                <a href="{{ route('internships.index') }}">
                                     Bridging Classrooms with Grassroots Action: Over 3,000 Interns Mobilized
                                 </a>
                             </h4>
                             <p>Collaborating with 80+ universities to provide practical field and technical experience across 15+ community welfare domains.</p>
-                            <a href="news-details.html" class="theme-btn">Explore Programs <i class="fa-solid fa-arrow-right-long"></i></a>
+                            <a href="{{ route('internships.index') }}" class="theme-btn">Explore Programs <i class="fa-solid fa-arrow-right-long"></i></a>
                         </div>
                     </div>
                 </div>

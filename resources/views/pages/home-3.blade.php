@@ -216,7 +216,7 @@
                                     Make Someone’s Life By Giving Of Yours's.
                                 </h1>
                                 <div class="hero-button-item wow fadeInUp" data-wow-delay=".5s">
-                                    <a href="contact.html" class="theme-btn border-btn">Join With Us <i class="fa-solid fa-arrow-right-long"></i></a>
+                                    <a href="{{ route('contact') }}" class="theme-btn border-btn">Join With Us <i class="fa-solid fa-arrow-right-long"></i></a>
                                     <span class="button-text">
                                         <a href="https://www.youtube.com/watch?v=Cn4G2lZ_g2I" class="video-btn ripple video-popup">
                                             <i class="fa-solid fa-play"></i></a>
@@ -353,13 +353,13 @@
                                     <img src="{{ asset('assets/img/home-2/service/01.png') }}" alt="img">
                                     <div class="causes-content">
                                         <h3>
-                                            <a href="project-details.html">Medical Lab</a>
+                                            <a href="{{ route('projects.index') }}">Medical Lab</a>
                                         </h3>
                                         <div class="content">
                                             <p>
                                                 “Overall, I cannot recommend The Gourmet Bistro highly enough. If you're looking for a restaurant that serves delicious.
                                             </p>
-                                            <a href="project-details.html" class="link-btn">Join With Us <i class="fa-solid fa-arrow-right-long"></i></a>
+                                            <a href="{{ route('projects.index') }}" class="link-btn">Join With Us <i class="fa-solid fa-arrow-right-long"></i></a>
                                         </div>
                                     </div>
                                 </div>
@@ -371,13 +371,13 @@
                                     <img src="{{ asset('assets/img/home-2/service/02.png') }}" alt="img">
                                     <div class="causes-content">
                                         <h3>
-                                            <a href="project-details.html">Education</a>
+                                            <a href="{{ route('projects.index') }}">Education</a>
                                         </h3>
                                         <div class="content">
                                             <p>
                                                 “Overall, I cannot recommend The Gourmet Bistro highly enough. If you're looking for a restaurant that serves delicious.
                                             </p>
-                                            <a href="project-details.html" class="link-btn">Join With Us <i class="fa-solid fa-arrow-right-long"></i></a>
+                                            <a href="{{ route('projects.index') }}" class="link-btn">Join With Us <i class="fa-solid fa-arrow-right-long"></i></a>
                                         </div>
                                     </div>
                                 </div>
@@ -389,13 +389,13 @@
                                     <img src="{{ asset('assets/img/home-2/service/03.png') }}" alt="img">
                                     <div class="causes-content">
                                         <h3>
-                                            <a href="project-details.html">Homeless</a>
+                                            <a href="{{ route('projects.index') }}">Homeless</a>
                                         </h3>
                                         <div class="content">
                                             <p>
                                                 “Overall, I cannot recommend The Gourmet Bistro highly enough. If you're looking for a restaurant that serves delicious.
                                             </p>
-                                            <a href="project-details.html" class="link-btn">Join With Us <i class="fa-solid fa-arrow-right-long"></i></a>
+                                            <a href="{{ route('projects.index') }}" class="link-btn">Join With Us <i class="fa-solid fa-arrow-right-long"></i></a>
                                         </div>
                                     </div>
                                 </div>
@@ -407,13 +407,13 @@
                                     <img src="{{ asset('assets/img/home-2/service/04.png') }}" alt="img">
                                     <div class="causes-content">
                                         <h3>
-                                            <a href="project-details.html">Food & Nutrition</a>
+                                            <a href="{{ route('projects.index') }}">Food & Nutrition</a>
                                         </h3>
                                         <div class="content">
                                             <p>
                                                 “Overall, I cannot recommend The Gourmet Bistro highly enough. If you're looking for a restaurant that serves delicious.
                                             </p>
-                                            <a href="project-details.html" class="link-btn">Join With Us <i class="fa-solid fa-arrow-right-long"></i></a>
+                                            <a href="{{ route('projects.index') }}" class="link-btn">Join With Us <i class="fa-solid fa-arrow-right-long"></i></a>
                                         </div>
                                     </div>
                                 </div>
@@ -422,7 +422,7 @@
                     </div>
                 </div>
                 <div class="causes-button">
-                    <a href="project-details.html" class="theme-btn">Discover More <i class="fa-solid fa-arrow-right-long"></i></a>
+                    <a href="{{ route('projects.index') }}" class="theme-btn">Discover More <i class="fa-solid fa-arrow-right-long"></i></a>
                 </div>
             </div>
          </section>
@@ -501,7 +501,7 @@
                                 </div>
                                 <div class="donation-content">
                                     <h4>
-                                        <a href="donation-details.html">Help Children Poor Insurance & Medical</a>
+                                        <a href="{{ route('projects.index') }}">Help Children Poor Insurance & Medical</a>
                                     </h4>
                                     <div class="pro-items">
                                         <div class="progress">
@@ -516,7 +516,7 @@
                                         <span>Goal - $60,000.00</span>
                                         </li>
                                     </ul>
-                                    <a href="donation-details.html" class="theme-btn style-2">Donte Now  <i class="fa-solid fa-arrow-right-long"></i></a>
+                                    <a href="{{ route('projects.index') }}" class="theme-btn style-2">Donte Now  <i class="fa-solid fa-arrow-right-long"></i></a>
                                 </div>
                             </div>
                         </div>
@@ -536,7 +536,7 @@
                                 </div>
                                 <div class="donation-content">
                                     <h4>
-                                        <a href="donation-details.html">Help us touch their lives of these youths</a>
+                                        <a href="{{ route('projects.index') }}">Help us touch their lives of these youths</a>
                                     </h4>
                                     <div class="pro-items style-2">
                                         <div class="progress">
@@ -551,7 +551,7 @@
                                         <span>Goal - $60,000.00</span>
                                         </li>
                                     </ul>
-                                    <a href="donation-details.html" class="theme-btn">Donte Now  <i class="fa-solid fa-arrow-right-long"></i></a>
+                                    <a href="{{ route('projects.index') }}" class="theme-btn">Donte Now  <i class="fa-solid fa-arrow-right-long"></i></a>
                                 </div>
                             </div>
                         </div>
@@ -571,7 +571,7 @@
                                 </div>
                                 <div class="donation-content">
                                     <h4>
-                                        <a href="donation-details.html">Raise found for clean & Healthy Water</a>
+                                        <a href="{{ route('projects.index') }}">Raise found for clean & Healthy Water</a>
                                     </h4>
                                     <div class="pro-items style-3">
                                         <div class="progress">
@@ -586,7 +586,7 @@
                                         <span>Goal - $60,000.00</span>
                                         </li>
                                     </ul>
-                                    <a href="donation-details.html" class="theme-btn style-3">Donte Now  <i class="fa-solid fa-arrow-right-long"></i></a>
+                                    <a href="{{ route('projects.index') }}" class="theme-btn style-3">Donte Now  <i class="fa-solid fa-arrow-right-long"></i></a>
                                 </div>
                             </div>
                         </div>
@@ -625,7 +625,7 @@
                                         <span>O</span>ur door are always open to more to more people who what to <br> support each other
                                     </h2>
                                 </div>
-                                <a href="contact.html" class="theme-btn wow fadeInUp" data-wow-delay=".3s">Get Involved <i class="fa-solid fa-arrow-right-long"></i></a>
+                                <a href="{{ route('contact') }}" class="theme-btn wow fadeInUp" data-wow-delay=".3s">Get Involved <i class="fa-solid fa-arrow-right-long"></i></a>
                             </div>
                         </div>
                     </div>
@@ -694,7 +694,7 @@
                                     </li>
                                 </ul>
                                 <div class="pricing-button">
-                                    <a href="pricing.html" class="theme-btn">Choose Your Plan  <i class="fa-solid fa-arrow-right-long"></i></a>
+                                    <a href="{{ route('contact') }}" class="theme-btn">Choose Your Plan  <i class="fa-solid fa-arrow-right-long"></i></a>
                                 </div>
                             </div>
                             <div class="pricing-right-card wow fadeInRight" data-wow-delay=".5s">
@@ -717,7 +717,7 @@
                                     </li>
                                 </ul>
                                 <div class="pricing-button">
-                                    <a href="pricing.html" class="theme-btn">Choose Your Plan  <i class="fa-solid fa-arrow-right-long"></i></a>
+                                    <a href="{{ route('contact') }}" class="theme-btn">Choose Your Plan  <i class="fa-solid fa-arrow-right-long"></i></a>
                                 </div>
                             </div>
                             <div class="pricing-right-card mb-0 wow fadeInRight" data-wow-delay=".7s">
@@ -740,7 +740,7 @@
                                     </li>
                                 </ul>
                                 <div class="pricing-button">
-                                    <a href="pricing.html" class="theme-btn">Choose Your Plan  <i class="fa-solid fa-arrow-right-long"></i></a>
+                                    <a href="{{ route('contact') }}" class="theme-btn">Choose Your Plan  <i class="fa-solid fa-arrow-right-long"></i></a>
                                 </div>
                             </div>
                         </div>
@@ -777,7 +777,7 @@
                                     </div>
                                     <div class="right-content">
                                         <h5>
-                                            <a href="event-details.html">Trustee leadership programmer</a>
+                                            <a href="{{ route('projects.index') }}">Trustee leadership programmer</a>
                                         </h5>
                                         <ul class="event-list">
                                             <li>
@@ -798,7 +798,7 @@
                                     </div>
                                     <div class="right-content">
                                         <h5>
-                                            <a href="event-details.html">Apprenticeship taster event</a>
+                                            <a href="{{ route('projects.index') }}">Apprenticeship taster event</a>
                                         </h5>
                                         <ul class="event-list">
                                             <li>
@@ -819,7 +819,7 @@
                                     </div>
                                     <div class="right-content">
                                         <h5>
-                                            <a href="event-details.html">Event health food for growing</a>
+                                            <a href="{{ route('projects.index') }}">Event health food for growing</a>
                                         </h5>
                                         <ul class="event-list">
                                             <li>
@@ -840,7 +840,7 @@
                                     </div>
                                     <div class="right-content">
                                         <h5>
-                                            <a href="event-details.html">Education for poor children</a>
+                                            <a href="{{ route('projects.index') }}">Education for poor children</a>
                                         </h5>
                                         <ul class="event-list">
                                             <li>
@@ -877,7 +877,7 @@
                                 <p class="text wow fadeInUp" data-wow-delay=".5s">
                                     Overall, I cannot recommend The Gourmet Bistro highly enough. If you're looking for a restaurant that serves delicious, beautifully presented dishes with impeccable service, look no further.
                                 </p>
-                                <a href="contact.html" class="theme-btn">More Details <i class="fa-solid fa-arrow-right-long"></i></a>
+                                <a href="{{ route('contact') }}" class="theme-btn">More Details <i class="fa-solid fa-arrow-right-long"></i></a>
                             </div>
                         </div>
                         <div class="col-lg-7">
@@ -1020,14 +1020,14 @@
                                     </li>
                                 </ul>
                                 <h3>
-                                    <a href="news-details.html">
+                                    <a href="{{ route('projects.index') }}">
                                         Discover unparalleled expertise in market
                                     </a>
                                 </h3>
                                 <p>
                                     “Overall, I cannot recommend The Gourmet Bistro highly enough. If you're looking for a restaurant that serves delicious, beautifully presented dishes.
                                 </p>
-                               <a href="news-details.html" class="theme-btn border-btn">Read More <i class="fa-solid fa-arrow-right-long"></i></a>
+                               <a href="{{ route('projects.index') }}" class="theme-btn border-btn">Read More <i class="fa-solid fa-arrow-right-long"></i></a>
                             </div>
                         </div>
                     </div>
@@ -1054,14 +1054,14 @@
                                     </li>
                                 </ul>
                                 <h3>
-                                    <a href="news-details.html">
+                                    <a href="{{ route('projects.index') }}">
                                         See you impact transparent donation tracking
                                     </a>
                                 </h3>
                                 <p>
                                     “Overall, I cannot recommend The Gourmet Bistro highly enough. If you're looking for a restaurant that serves delicious, beautifully presented dishes.
                                 </p>
-                               <a href="news-details.html" class="theme-btn border-btn">Read More <i class="fa-solid fa-arrow-right-long"></i></a>
+                               <a href="{{ route('projects.index') }}" class="theme-btn border-btn">Read More <i class="fa-solid fa-arrow-right-long"></i></a>
                             </div>
                         </div>
                     </div>

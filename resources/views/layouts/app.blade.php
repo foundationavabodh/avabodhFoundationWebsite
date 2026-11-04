@@ -275,13 +275,13 @@
                         </p>
                         <ul class="footer-bottom-list">
                             <li>
-                                <a href="faq.html">Faq</a>
+                                <a href="{{ route('about') }}#faq">FAQ</a>
                             </li>
                             <li>
-                                <a href="contact.html">Careers</a>
+                                <a href="{{ route('internships.index') }}">Careers</a>
                             </li>
                             <li>
-                                <a href="contact.html">Contact</a>
+                                <a href="{{ route('contact') }}">Contact</a>
                             </li>
                         </ul>
                     </div>
