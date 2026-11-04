@@ -511,12 +511,12 @@
                 <div class="col-xl-4 col-lg-6 col-md-6 wow fadeInUp" data-wow-delay=".3s">
                     <div class="causes-card-item-3">
                         <div class="causes-image">
-                            <img src="{{ asset('assets/img/home-2/donation/01.jpg') }}" alt="img">
+                            <img src="{{ asset('assets/img/causes/educational-empowerment.jpg') }}" alt="Volunteers handing school bags and stationery kits to schoolchildren at a Project Saath-Saath distribution" loading="lazy">
                             <div class="causes-layer-wrapper">
-                                <div class="causes-layer-image" style="background-image: url('{{ asset('assets/img/home-2/donation/01.jpg') }}');"></div>
-                                <div class="causes-layer-image" style="background-image: url('{{ asset('assets/img/home-2/donation/01.jpg') }}');"></div>
-                                <div class="causes-layer-image" style="background-image: url('{{ asset('assets/img/home-2/donation/01.jpg') }}');"></div>
-                                <div class="causes-layer-image" style="background-image: url('{{ asset('assets/img/home-2/donation/01.jpg') }}');"></div>
+                                <div class="causes-layer-image" style="background-image: url('{{ asset('assets/img/causes/educational-empowerment.jpg') }}');"></div>
+                                <div class="causes-layer-image" style="background-image: url('{{ asset('assets/img/causes/educational-empowerment.jpg') }}');"></div>
+                                <div class="causes-layer-image" style="background-image: url('{{ asset('assets/img/causes/educational-empowerment.jpg') }}');"></div>
+                                <div class="causes-layer-image" style="background-image: url('{{ asset('assets/img/causes/educational-empowerment.jpg') }}');"></div>
                             </div>
                         </div>
                         <div class="causes-content">
@@ -544,12 +544,12 @@
                 <div class="col-xl-4 col-lg-6 col-md-6 wow fadeInUp" data-wow-delay=".5s">
                     <div class="causes-card-item-3">
                         <div class="causes-image">
-                            <img src="{{ asset('assets/img/home-2/donation/02.jpg') }}" alt="img">
+                            <img src="{{ asset('assets/img/causes/substance-abuse-sensitization.jpg') }}" alt="Avabodh volunteers and a traffic police officer sharing awareness leaflets with commuters at a city signal" loading="lazy">
                             <div class="causes-layer-wrapper">
-                                <div class="causes-layer-image" style="background-image: url('{{ asset('assets/img/home-2/donation/02.jpg') }}');"></div>
-                                <div class="causes-layer-image" style="background-image: url('{{ asset('assets/img/home-2/donation/02.jpg') }}');"></div>
-                                <div class="causes-layer-image" style="background-image: url('{{ asset('assets/img/home-2/donation/02.jpg') }}');"></div>
-                                <div class="causes-layer-image" style="background-image: url('{{ asset('assets/img/home-2/donation/02.jpg') }}');"></div>
+                                <div class="causes-layer-image" style="background-image: url('{{ asset('assets/img/causes/substance-abuse-sensitization.jpg') }}');"></div>
+                                <div class="causes-layer-image" style="background-image: url('{{ asset('assets/img/causes/substance-abuse-sensitization.jpg') }}');"></div>
+                                <div class="causes-layer-image" style="background-image: url('{{ asset('assets/img/causes/substance-abuse-sensitization.jpg') }}');"></div>
+                                <div class="causes-layer-image" style="background-image: url('{{ asset('assets/img/causes/substance-abuse-sensitization.jpg') }}');"></div>
                             </div>
                         </div>
                         <div class="causes-content">
@@ -577,12 +577,12 @@
                 <div class="col-xl-4 col-lg-6 col-md-6 wow fadeInUp" data-wow-delay=".7s">
                     <div class="causes-card-item-3">
                         <div class="causes-image">
-                            <img src="{{ asset('assets/img/home-2/donation/03.jpg') }}" alt="img">
+                            <img src="{{ asset('assets/img/causes/grassroots-digital-enablement.jpg') }}" alt="Volunteers and a mentor planning digital tools and campaigns for grassroots NGOs" loading="lazy">
                             <div class="causes-layer-wrapper">
-                                <div class="causes-layer-image" style="background-image: url('{{ asset('assets/img/home-2/donation/03.jpg') }}');"></div>
-                                <div class="causes-layer-image" style="background-image: url('{{ asset('assets/img/home-2/donation/03.jpg') }}');"></div>
-                                <div class="causes-layer-image" style="background-image: url('{{ asset('assets/img/home-2/donation/03.jpg') }}');"></div>
-                                <div class="causes-layer-image" style="background-image: url('{{ asset('assets/img/home-2/donation/03.jpg') }}');"></div>
+                                <div class="causes-layer-image" style="background-image: url('{{ asset('assets/img/causes/grassroots-digital-enablement.jpg') }}');"></div>
+                                <div class="causes-layer-image" style="background-image: url('{{ asset('assets/img/causes/grassroots-digital-enablement.jpg') }}');"></div>
+                                <div class="causes-layer-image" style="background-image: url('{{ asset('assets/img/causes/grassroots-digital-enablement.jpg') }}');"></div>
+                                <div class="causes-layer-image" style="background-image: url('{{ asset('assets/img/causes/grassroots-digital-enablement.jpg') }}');"></div>
                             </div>
                         </div>
                         <div class="causes-content">
@@ -685,7 +685,7 @@
                 <div class="row g-4">
                     <div class="col-lg-6">
                         <div class="choose-us-image">
-                            <img src="{{ asset('assets/img/home-2/counter/01.jpg') }}" alt="img" class="wow img-custom-anim-left" data-wow-duration="1.3s" data-wow-delay="0.3s">
+                            <img src="{{ asset('assets/img/choose-us/why-partner-volunteers.jpg') }}" alt="Avabodh volunteers with a community member at a school-kit distribution" class="wow img-custom-anim-left" data-wow-duration="1.3s" data-wow-delay="0.3s">
                             <div class="shape">
                                 <img src="{{ asset('assets/img/home-1/feature/shape-1.png') }}" alt="img">
                             </div>
