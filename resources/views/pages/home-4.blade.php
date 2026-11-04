@@ -379,7 +379,7 @@
                                 </div>
                             </div>
                             <div class="service-image">
-                                <img src="{{ asset('assets/img/home-1/project/01.jpg') }}" alt="img">
+                                <img src="{{ asset('assets/img/service/corporate-csr-collaboration.jpg') }}" alt="Corporate and NGO leaders discussing a CSR collaboration" loading="lazy">
                                 <a href="{{ route('internships.index') }}" class="icon">
                                     <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 30 30" fill="none">
                                     <path fill-rule="evenodd" clip-rule="evenodd" d="M23.0156 3.66935C4.35751 11.2608 3.60376 27.2925 3.60376 27.2925C3.5822 27.7294 3.91876 28.102 4.35611 28.124C4.79298 28.1461 5.16564 27.809 5.18767 27.3717C5.18767 27.3717 6.02158 11.8373 24.4603 4.80419C23.9995 5.93435 23.4099 6.97451 22.8881 8.07654C22.7011 8.47216 22.8699 8.94513 23.2655 9.13263C23.6611 9.31966 24.1341 9.15044 24.3216 8.75529C24.9024 7.52763 25.5614 6.37216 26.0503 5.09622C26.0995 4.96779 26.4994 3.90044 26.512 3.64544C26.5341 3.2006 26.281 2.98216 26.1244 2.88607C25.5877 2.55654 24.908 2.35638 24.1866 2.23076C23.2669 2.07044 22.2755 2.03154 21.5274 1.88904C21.0975 1.80747 20.6822 2.08966 20.6002 2.51951C20.5186 2.94935 20.8013 3.36513 21.2311 3.44669C21.7458 3.54466 22.3734 3.59622 23.0156 3.66935Z" fill="#0B4E3D"/>
@@ -405,7 +405,7 @@
                                 </div>
                             </div>
                             <div class="service-image">
-                                <img src="{{ asset('assets/img/home-1/project/02.jpg') }}" alt="img">
+                                <img src="{{ asset('assets/img/service/ngo-digital-tech-support.jpg') }}" alt="Volunteers helping NGO staff with digital tools on a laptop" loading="lazy">
                                 <a href="{{ route('internships.index') }}" class="icon">
                                     <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 30 30" fill="none">
                                     <path fill-rule="evenodd" clip-rule="evenodd" d="M23.0156 3.66935C4.35751 11.2608 3.60376 27.2925 3.60376 27.2925C3.5822 27.7294 3.91876 28.102 4.35611 28.124C4.79298 28.1461 5.16564 27.809 5.18767 27.3717C5.18767 27.3717 6.02158 11.8373 24.4603 4.80419C23.9995 5.93435 23.4099 6.97451 22.8881 8.07654C22.7011 8.47216 22.8699 8.94513 23.2655 9.13263C23.6611 9.31966 24.1341 9.15044 24.3216 8.75529C24.9024 7.52763 25.5614 6.37216 26.0503 5.09622C26.0995 4.96779 26.4994 3.90044 26.512 3.64544C26.5341 3.2006 26.281 2.98216 26.1244 2.88607C25.5877 2.55654 24.908 2.35638 24.1866 2.23076C23.2669 2.07044 22.2755 2.03154 21.5274 1.88904C21.0975 1.80747 20.6822 2.08966 20.6002 2.51951C20.5186 2.94935 20.8013 3.36513 21.2311 3.44669C21.7458 3.54466 22.3734 3.59622 23.0156 3.66935Z" fill="#0B4E3D"/>
@@ -431,7 +431,7 @@
                                 </div>
                             </div>
                             <div class="service-image">
-                                <img src="{{ asset('assets/img/home-1/project/03.jpg') }}" alt="img">
+                                <img src="{{ asset('assets/img/service/school-learning-relief.jpg') }}" alt="Smiling schoolgirl holding a school bag and stationery kit in her classroom" loading="lazy">
                                 <a href="{{ route('internships.index') }}" class="icon">
                                     <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 30 30" fill="none">
                                     <path fill-rule="evenodd" clip-rule="evenodd" d="M23.0156 3.66935C4.35751 11.2608 3.60376 27.2925 3.60376 27.2925C3.5822 27.7294 3.91876 28.102 4.35611 28.124C4.79298 28.1461 5.16564 27.809 5.18767 27.3717C5.18767 27.3717 6.02158 11.8373 24.4603 4.80419C23.9995 5.93435 23.4099 6.97451 22.8881 8.07654C22.7011 8.47216 22.8699 8.94513 23.2655 9.13263C23.6611 9.31966 24.1341 9.15044 24.3216 8.75529C24.9024 7.52763 25.5614 6.37216 26.0503 5.09622C26.0995 4.96779 26.4994 3.90044 26.512 3.64544C26.5341 3.2006 26.281 2.98216 26.1244 2.88607C25.5877 2.55654 24.908 2.35638 24.1866 2.23076C23.2669 2.07044 22.2755 2.03154 21.5274 1.88904C21.0975 1.80747 20.6822 2.08966 20.6002 2.51951C20.5186 2.94935 20.8013 3.36513 21.2311 3.44669C21.7458 3.54466 22.3734 3.59622 23.0156 3.66935Z" fill="#0B4E3D"/>
@@ -457,7 +457,7 @@
                                 </div>
                             </div>
                             <div class="service-image">
-                                <img src="{{ asset('assets/img/home-1/project/01.jpg') }}" alt="img">
+                                <img src="{{ asset('assets/img/service/civic-health-awareness-drive.jpg') }}" alt="Volunteers and a traffic police officer running a street awareness campaign" loading="lazy">
                                 <a href="{{ route('internships.index') }}" class="icon">
                                     <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 30 30" fill="none">
                                     <path fill-rule="evenodd" clip-rule="evenodd" d="M23.0156 3.66935C4.35751 11.2608 3.60376 27.2925 3.60376 27.2925C3.5822 27.7294 3.91876 28.102 4.35611 28.124C4.79298 28.1461 5.16564 27.809 5.18767 27.3717C5.18767 27.3717 6.02158 11.8373 24.4603 4.80419C23.9995 5.93435 23.4099 6.97451 22.8881 8.07654C22.7011 8.47216 22.8699 8.94513 23.2655 9.13263C23.6611 9.31966 24.1341 9.15044 24.3216 8.75529C24.9024 7.52763 25.5614 6.37216 26.0503 5.09622C26.0995 4.96779 26.4994 3.90044 26.512 3.64544C26.5341 3.2006 26.281 2.98216 26.1244 2.88607C25.5877 2.55654 24.908 2.35638 24.1866 2.23076C23.2669 2.07044 22.2755 2.03154 21.5274 1.88904C21.0975 1.80747 20.6822 2.08966 20.6002 2.51951C20.5186 2.94935 20.8013 3.36513 21.2311 3.44669C21.7458 3.54466 22.3734 3.59622 23.0156 3.66935Z" fill="#0B4E3D"/>
@@ -483,7 +483,7 @@
                                 </div>
                             </div>
                             <div class="service-image">
-                                <img src="{{ asset('assets/img/home-1/project/02.jpg') }}" alt="img">
+                                <img src="{{ asset('assets/img/service/youth-internship-field-placement.jpg') }}" alt="Group of Avabodh student interns in green volunteer t-shirts on a campus" loading="lazy">
                                 <a href="{{ route('internships.index') }}" class="icon">
                                     <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 30 30" fill="none">
                                     <path fill-rule="evenodd" clip-rule="evenodd" d="M23.0156 3.66935C4.35751 11.2608 3.60376 27.2925 3.60376 27.2925C3.5822 27.7294 3.91876 28.102 4.35611 28.124C4.79298 28.1461 5.16564 27.809 5.18767 27.3717C5.18767 27.3717 6.02158 11.8373 24.4603 4.80419C23.9995 5.93435 23.4099 6.97451 22.8881 8.07654C22.7011 8.47216 22.8699 8.94513 23.2655 9.13263C23.6611 9.31966 24.1341 9.15044 24.3216 8.75529C24.9024 7.52763 25.5614 6.37216 26.0503 5.09622C26.0995 4.96779 26.4994 3.90044 26.512 3.64544C26.5341 3.2006 26.281 2.98216 26.1244 2.88607C25.5877 2.55654 24.908 2.35638 24.1866 2.23076C23.2669 2.07044 22.2755 2.03154 21.5274 1.88904C21.0975 1.80747 20.6822 2.08966 20.6002 2.51951C20.5186 2.94935 20.8013 3.36513 21.2311 3.44669C21.7458 3.54466 22.3734 3.59622 23.0156 3.66935Z" fill="#0B4E3D"/>
@@ -1146,6 +1146,30 @@
 
             /* Same treatment for the Font Awesome icons that replaced the template's
                SVG images in the service cards, Our Commitment boxes and the counters. */
+            /* Equal-height service cards. On wide screens every card is exactly 500px
+               tall; on narrower screens (where the photo stacks under the text and the
+               card needs more room) the cards simply stretch to match the tallest one. */
+            .service-slider-3 .swiper-slide {
+                height: auto;
+            }
+            .service-card-items-3 {
+                height: 100%;
+            }
+            @media (min-width: 1400px) {
+                .service-card-items-3 {
+                    height: 500px;
+                }
+                .service-card-items-3 .service-content {
+                    padding-top: 24px;
+                    padding-bottom: 24px;
+                }
+            }
+
+            .service-card-items-3 .service-content .icon {
+                margin-bottom: 20px;
+                display: grid;
+                place-items: center; /* keeps the icon centred inside the badge */
+            }
             .service-card-items-3 .service-content .icon i {
                 color: #fff;
                 font-size: 28px;
