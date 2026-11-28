@@ -5,7 +5,9 @@ namespace App\Http\Requests;
 use App\Enums\InternshipStatus;
 use App\Models\Internship;
 use App\Models\InternshipApplication;
+use App\Models\InternshipDomain;
 use Illuminate\Foundation\Http\FormRequest;
+use Illuminate\Validation\Rule;
 use Illuminate\Validation\Validator;
 
 class StoreInternshipApplicationRequest extends FormRequest
@@ -33,7 +35,14 @@ class StoreInternshipApplicationRequest extends FormRequest
             // needed and any pre-existing rows are unaffected.
             // Required + exactly 10 digits, same rule as the public contact form.
             'phone' => ['required', 'digits:10'],
-            'preferred_domain_id' => ['nullable', 'integer', 'exists:internship_domains,id'],
+            // Compulsory, and must be one of the active domains offered in the form.
+            // (Only if no active domain exists at all does it fall back to optional, so
+            // an empty domain list can never make the whole form impossible to submit.)
+            'preferred_domain_id' => [
+                InternshipDomain::query()->where('is_active', true)->exists() ? 'required' : 'nullable',
+                'integer',
+                Rule::exists('internship_domains', 'id')->where('is_active', true),
+            ],
             // college_name is a <select> of common local colleges plus an "Other"
             // option; when "Other" is chosen, college_name_other holds the actual
             // free-text name the applicant typed (see InternshipController@store,
@@ -59,6 +68,8 @@ class StoreInternshipApplicationRequest extends FormRequest
             'email.email' => 'Please enter a valid email address.',
             'phone.required' => 'Please enter your contact number.',
             'phone.digits' => 'Please enter a valid 10-digit contact number.',
+            'preferred_domain_id.required' => 'Please select your preferred domain.',
+            'preferred_domain_id.exists' => 'Please select a valid preferred domain.',
             'college_name.required' => 'Please select your college.',
             'college_name_other.required_if' => 'Please enter your college name.',
             'address.required' => 'Please enter your address.',

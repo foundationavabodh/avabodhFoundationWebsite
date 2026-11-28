@@ -250,12 +250,20 @@
                                     </div>
 
                                     <div class="col-lg-6">
-                                        <select name="preferred_domain_id" id="preferred_domain_id" class="single-select">
-                                            <option value="">Preferred Domain (optional)</option>
+                                        <select name="preferred_domain_id" id="preferred_domain_id" class="single-select @error('preferred_domain_id') is-invalid @enderror">
+                                            <option value="">Preferred Domain {{ $domains->isNotEmpty() ? '*' : '(optional)' }}</option>
                                             @foreach ($domains as $domain)
                                                 <option value="{{ $domain->id }}" @selected(old('preferred_domain_id') == $domain->id)>{{ $domain->name }}</option>
                                             @endforeach
                                         </select>
+                                        {{-- Same niceSelect caveat as #college_name / #internship_id: the real <select>
+                                             is hidden, so it is validated in JS rather than with native "required". --}}
+                                        <div id="domain-select-error" class="text-danger small mt-2 d-none">
+                                            Please select your preferred domain.
+                                        </div>
+                                        @error('preferred_domain_id')
+                                            <div class="text-danger small mt-2">{{ $message }}</div>
+                                        @enderror
                                     </div>
 
                                     <div class="col-lg-6">
@@ -338,6 +346,9 @@
             const collegeSelectError = document.getElementById('college-select-error');
             const collegeOtherWrapper = document.getElementById('college-other-wrapper');
             const collegeOtherInput = document.getElementById('college_name_other');
+            const domainSelect = document.getElementById('preferred_domain_id');
+            const domainSelectError = document.getElementById('domain-select-error');
+            const domainRequired = {{ $domains->isNotEmpty() ? 'true' : 'false' }};
 
             // "Apply Now" on an Open Positions card pre-selects that internship and
             // jumps to the form, instead of the applicant having to find it again
@@ -392,6 +403,20 @@
             }
             collegeSelect.addEventListener('change', handleCollegeChange);
 
+            function handleDomainChange() {
+                if (domainSelect.value) {
+                    domainSelectError.classList.add('d-none');
+                    const widget = domainSelect.nextElementSibling;
+                    if (widget) {
+                        widget.classList.remove('is-invalid');
+                    }
+                }
+            }
+            if (window.jQuery) {
+                jQuery(domainSelect).on('change', handleDomainChange);
+            }
+            domainSelect.addEventListener('change', handleDomainChange);
+
             applicationForm.addEventListener('submit', function (e) {
                 const internshipWidget = internshipSelect.nextElementSibling;
                 const collegeWidget = collegeSelect.nextElementSibling;
@@ -426,6 +451,23 @@
                 collegeSelectError.classList.add('d-none');
                 if (collegeWidget) {
                     collegeWidget.classList.remove('is-invalid');
+                }
+
+                // preferred_domain_id is compulsory too (also enforced server-side).
+                const domainWidget = domainSelect.nextElementSibling;
+                if (domainRequired && !domainSelect.value) {
+                    e.preventDefault();
+                    domainSelectError.classList.remove('d-none');
+                    if (domainWidget && domainWidget.classList.contains('nice-select')) {
+                        domainWidget.classList.add('is-invalid');
+                        domainWidget.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                    }
+                    return false;
+                }
+
+                domainSelectError.classList.add('d-none');
+                if (domainWidget) {
+                    domainWidget.classList.remove('is-invalid');
                 }
 
                 if (collegeSelect.value === 'Other' && !collegeOtherInput.value.trim()) {
