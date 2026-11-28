@@ -37,14 +37,17 @@
                             <div class="section-title style-2 mb-0">
                                 <span class="sub-title wow fadeInUp">About Us</span>
                                 <h2 class="wow fadeInUp" data-wow-delay=".3s">
-                                    <span>B</span>uilding futures one step at a time, one community at a time.
+                                    <span>B</span>ridging Corporates, Colleges, and Grassroots NGOs for Lasting Social Impact
                                 </h2>
                             </div>
                             <p class="text wow fadeInUp" data-wow-delay=".5s">
-                                Avabodh Foundation started with a simple idea: that access to
-                                education, healthcare and a supportive community shouldn't depend
-                                on circumstance. Today we work alongside students, volunteers and
-                                local partners to make that access a little more within reach.
+                                Incorporated in January 2021 (CIN: U80900MH2021NPL352874),
+                                Avabodh Foundation operates on a simple yet powerful conviction:
+                                sustainable change happens when corporate vision, academic talent,
+                                and grassroots execution unite. Based in Nagpur, we empower
+                                verified non-profits with digital infrastructure and human capital
+                                while providing university students hands-on experiential learning
+                                across real-world community initiatives.
                             </p>
                             <div class="about-image wow img-custom-anim-left" data-wow-duration="1.3s" data-wow-delay="0.3s">
                                 <img src="{{ asset('assets/img/home-2/about/01.jpg') }}" alt="img">
@@ -63,10 +66,9 @@
                                             <img src="{{ asset('assets/img/home-2/icon/01.svg') }}" alt="img">
                                         </div>
                                         <div class="content">
-                                            <h5>Quality Education</h5>
+                                            <h5>Corporate CSR Collaborations</h5>
                                             <p>
-                                                Tutoring and learning support for students who need
-                                                a head start.
+                                                Pairing socially responsible businesses with vetted grassroots initiatives to design, execute, and audit high-impact CSR programs aligned with UN Sustainable Development Goals.
                                             </p>
                                         </div>
                                     </div>
@@ -75,10 +77,9 @@
                                             <img src="{{ asset('assets/img/home-2/icon/01.svg') }}" alt="img">
                                         </div>
                                         <div class="content">
-                                            <h5>Community Healthcare</h5>
+                                            <h5>Youth &amp; Civic Internships</h5>
                                             <p>
-                                                Basic health outreach for families who can't
-                                                easily reach it otherwise.
+                                                Mobilizing 3,000+ students across 80+ partner colleges through structured 120-hour internships spanning 15+ tracks—from field research and awareness drives to digital development.
                                             </p>
                                         </div>
                                     </div>
@@ -89,10 +90,9 @@
                                             <img src="{{ asset('assets/img/home-2/icon/03.svg') }}" alt="img">
                                         </div>
                                         <div class="content">
-                                            <h5>Skill Development</h5>
+                                            <h5>NGO Digital Enablement</h5>
                                             <p>
-                                                Practical training that helps people build a
-                                                livelihood, not just get by.
+                                                Strengthening 130+ grassroots non-profits with pro-bono website development, campaign branding, and digital outreach to build donor trust and public visibility.
                                             </p>
                                         </div>
                                     </div>
@@ -101,10 +101,9 @@
                                             <img src="{{ asset('assets/img/home-2/icon/04.svg') }}" alt="img">
                                         </div>
                                         <div class="content">
-                                            <h5>Community First</h5>
+                                            <h5>Direct Community Welfare</h5>
                                             <p>
-                                                Every program is shaped by listening to the
-                                                community it serves.
+                                                Executing ground-level drives in Nagpur—including school bag and stationery distribution for underprivileged NMC students and street-level anti-drug sensitization with local authorities.
                                             </p>
                                         </div>
                                     </div>
@@ -220,10 +219,7 @@
                                         data-bs-parent="#accordionExample">
                                         <div class="accordion-body">
                                             <p>
-                                                We run education support, skill-building and
-                                                community outreach programs, working directly with
-                                                local volunteers and partners rather than at a
-                                                distance.
+                                                We act as an impact bridge connecting corporates, colleges, and grassroots NGOs. We execute direct community welfare drives (such as school kit distributions and anti-drug awareness campaigns), provide pro-bono tech and digital support to 130+ non-profits, and run structured social internships for college students.
                                             </p>
                                         </div>
                                     </div>
@@ -232,17 +228,14 @@
                                     <h2 class="accordion-header" id="headingOne">
                                         <button class="accordion-button" type="button" data-bs-toggle="collapse"
                                             data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
-                                            How can I get involved?
+                                            How can students or colleges get involved?
                                         </button>
                                     </h2>
                                     <div id="collapseOne" class="accordion-collapse collapse show"
                                         aria-labelledby="headingOne" data-bs-parent="#accordionExample">
                                         <div class="accordion-body">
                                             <p>
-                                                You can volunteer, apply through our internship
-                                                program, or support an active project directly --
-                                                see the Internship Portal and Projects pages for
-                                                current openings.
+                                                Undergraduate and postgraduate students can apply through our Internship Portal for 3-to-6-month (120-hour) internships across 15+ departments—including fieldwork, web/app development, content creation, digital marketing, and survey research. Colleges can also partner with us for Service Learning coursework and campus orientations.
                                             </p>
                                         </div>
                                     </div>
@@ -252,16 +245,14 @@
                                         <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
                                             data-bs-target="#collapsethree" aria-expanded="false"
                                             aria-controls="collapsethree">
-                                            Are donations tax-deductible?
+                                            What is Avabodh Foundation&#39;s legal registration status?
                                         </button>
                                     </h2>
                                     <div id="collapsethree" class="accordion-collapse collapse"
                                         aria-labelledby="headingthree" data-bs-parent="#accordionExample">
                                         <div class="accordion-body">
                                             <p>
-                                                This depends on your country's tax rules and our
-                                                registration status -- get in touch with us
-                                                directly for the specifics before you donate.
+                                                Avabodh Foundation is formally incorporated under the Companies Act as a non-profit company limited by guarantee (Section 8) on January 1, 2021, under Corporate Identification Number U80900MH2021NPL352874.
                                             </p>
                                         </div>
                                     </div>
@@ -271,16 +262,14 @@
                                         <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
                                             data-bs-target="#collapsefour" aria-expanded="false"
                                             aria-controls="collapsefour">
-                                            Where does my donation go?
+                                            How do you support other NGOs and CSR partners?
                                         </button>
                                     </h2>
                                     <div id="collapsefour" class="accordion-collapse collapse" aria-labelledby="headingfour"
                                         data-bs-parent="#accordionExample">
                                         <div class="accordion-body">
                                             <p>
-                                                Straight to the project you choose -- each one on
-                                                our Projects page lists what it's raising for and
-                                                how far it's gotten.
+                                                For corporates, we identify vetted grassroots projects and manage end-to-end execution with transparent expenditure documentation. For partner NGOs, we provide skilled student volunteer cohorts alongside pro-bono web development and digital campaign branding.
                                             </p>
                                         </div>
                                     </div>
@@ -290,16 +279,14 @@
                                         <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
                                             data-bs-target="#collapsefive" aria-expanded="false"
                                             aria-controls="collapsefive">
-                                            Do you take one-time volunteers, or only regular ones?
+                                            Do you accept one-time volunteers as well as long-term interns?
                                         </button>
                                     </h2>
                                     <div id="collapsefive" class="accordion-collapse collapse" aria-labelledby="headingfive"
                                         data-bs-parent="#accordionExample">
                                         <div class="accordion-body">
                                             <p>
-                                                Both -- some of our volunteers help with a single
-                                                event, others stay on for an ongoing program. There's
-                                                a place for whatever time you can give.
+                                                Yes. Whether you want to participate in a single weekend awareness rally or complete a full 120-hour structured internship, we match your availability and skills with active community projects.
                                             </p>
                                         </div>
                                     </div>
