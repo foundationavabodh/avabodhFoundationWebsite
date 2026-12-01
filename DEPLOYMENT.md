@@ -1,6 +1,6 @@
 # Deploying avabodhfoundation.org on cPanel shared hosting
 
-Target: `https://www.avabodhfoundation.org` · Laravel 13 + Filament 5 · MySQL · PHP 8.3+
+Target: `https://www.avabodhfoundation.org` · Laravel 13 + Filament 5 · MySQL · PHP 8.4+
 
 Layout on the server (the app stays **outside** the public web folder, so `.env` and code are never downloadable):
 
@@ -11,7 +11,7 @@ Layout on the server (the app stays **outside** the public web folder, so `.env`
 
 ## 1. Before you start (in cPanel)
 
-1. **PHP version**: *Select PHP Version* (or *MultiPHP Manager*) -> set the domain to **PHP 8.3 or newer**.
+1. **PHP version**: *Select PHP Version* (or *MultiPHP Manager*) -> set the domain to **PHP 8.4 or newer**.
    In the extensions list make sure these are ticked: `mbstring, openssl, pdo_mysql, tokenizer, xml, ctype, json, fileinfo, bcmath, intl, zip, gd, curl`.
 2. **SSL**: *SSL/TLS Status* -> run **AutoSSL** for `avabodhfoundation.org` and `www.avabodhfoundation.org`.
 3. **Database**: *MySQL Database Wizard* -> create a database (e.g. `cpuser_avabodh`), a user with a strong password, and give it **ALL PRIVILEGES**. Write down the three names.
@@ -97,7 +97,7 @@ cPanel -> *Backup* -> download a full backup monthly, plus a phpMyAdmin **Export
 | Symptom | Fix |
 |---|---|
 | 500 error, blank page | Check `avabodh/storage/logs/laravel.log`; usually wrong `.env` DB values or storage permissions |
-| "Class not found" / vendor errors | PHP version below 8.3, or the app zip was not fully extracted |
+| "Class not found" / vendor errors | PHP version below 8.4, or the app zip was not fully extracted |
 | Images missing | `/storage` link not created (step 7) |
 | Mails not arriving | Check `MAIL_*` values; confirm the mailbox exists; look in spam |
 | Old settings after editing `.env` | Clear the config cache (step 8 note) |
