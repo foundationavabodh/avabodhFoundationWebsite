@@ -12,7 +12,9 @@ return Application::configure(basePath: dirname(__DIR__))
         health: '/up',
     )
     ->withMiddleware(function (Middleware $middleware): void {
-        //
+        // The payment gateway posts here without a CSRF token; the route verifies the
+        // gateway's HMAC signature instead.
+        $middleware->preventRequestForgery(except: ['webhooks/razorpay']);
     })
     ->withExceptions(function (Exceptions $exceptions): void {
         $exceptions->shouldRenderJsonWhen(

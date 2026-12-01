@@ -1,6 +1,8 @@
 <?php
 
+use App\Http\Controllers\CampaignController;
 use App\Http\Controllers\ContactController;
+use App\Http\Controllers\DonationController;
 use App\Http\Controllers\ApplicantAccountController;
 use App\Http\Controllers\ApplicantAuthController;
 use App\Http\Controllers\InternshipController;
@@ -8,6 +10,7 @@ use App\Http\Middleware\EnsureApplicantAuthenticated;
 use App\Http\Controllers\PartnerController;
 use App\Http\Controllers\PartnerRegistrationController;
 use App\Http\Controllers\ProjectController;
+use App\Http\Controllers\RazorpayWebhookController;
 use App\Models\Partner;
 use App\Models\Slider;
 use Illuminate\Support\Facades\Route;
@@ -83,3 +86,24 @@ Route::prefix('internships/applicant')->name('applicant.')->group(function () {
         Route::post('/logout', [ApplicantAuthController::class, 'logout'])->name('logout');
     });
 });
+
+// Fundraising campaigns with a hard goal cap (see FUNDRAISING.md).
+Route::get('/campaigns', [CampaignController::class, 'index'])->name('campaigns.index');
+Route::get('/campaigns/{campaign:slug}', [CampaignController::class, 'show'])->name('campaigns.show');
+Route::get('/campaigns/{campaign:slug}/status', [CampaignController::class, 'status'])
+    ->name('campaigns.status')
+    ->middleware('throttle:60,1');
+
+Route::post('/donations/create-order', [DonationController::class, 'createOrder'])
+    ->name('donations.create-order')
+    ->middleware('throttle:10,1');
+Route::post('/donations/verify', [DonationController::class, 'verify'])
+    ->name('donations.verify')
+    ->middleware('throttle:20,1');
+Route::get('/donations/{orderId}/status', [DonationController::class, 'status'])
+    ->name('donations.status')
+    ->middleware('throttle:60,1');
+
+// Payment gateway callback. CSRF-exempt (see bootstrap/app.php); protected by the HMAC
+// signature check instead.
+Route::post('/webhooks/razorpay', RazorpayWebhookController::class)->name('webhooks.razorpay');
