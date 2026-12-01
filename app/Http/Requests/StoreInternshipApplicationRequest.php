@@ -12,6 +12,15 @@ use Illuminate\Validation\Validator;
 
 class StoreInternshipApplicationRequest extends FormRequest
 {
+    /**
+     * A failed submission goes back to the application form itself (#apply), not the
+     * top of the page, so the errors are in view straight away.
+     */
+    protected function getRedirectUrl(): string
+    {
+        return route('internships.index').'#apply';
+    }
+
     public function authorize(): bool
     {
         return true;
@@ -88,19 +97,32 @@ class StoreInternshipApplicationRequest extends FormRequest
                 $validator->errors()->add('internship_id', 'This internship is no longer accepting applications.');
             }
 
-            $email = $this->input('email');
+            // A person registers once. If this email address or this mobile number is
+            // already on a submitted application (for ANY internship), the form is
+            // rejected and they are pointed to Applicant Login instead. Emails are
+            // compared case-insensitively; phone numbers on older rows may have been
+            // stored with a +91 / 0 prefix, so any stored value ending in the same
+            // 10 digits counts as the same number.
+            $email = trim((string) $this->input('email'));
+            $phone = preg_replace('/\D+/', '', (string) $this->input('phone'));
 
-            // One applicant applying to several different internships with the same
-            // email is fine -- this only blocks a second application for the *same*
-            // internship with the same email address.
-            if ($email && $internshipId) {
-                $alreadyApplied = InternshipApplication::query()
-                    ->where('internship_id', $internshipId)
-                    ->whereRaw('LOWER(email) = ?', [mb_strtolower($email)])
+            if ($email !== '' && ! $validator->errors()->has('email')) {
+                $emailTaken = InternshipApplication::query()
+                    ->whereRaw('LOWER(TRIM(email)) = ?', [mb_strtolower($email)])
                     ->exists();
 
-                if ($alreadyApplied) {
-                    $validator->errors()->add('email', 'An application for this internship has already been submitted with this email address.');
+                if ($emailTaken) {
+                    $validator->errors()->add('email', 'This email address is already registered. Please use "Applicant Login" to check your application status.');
+                }
+            }
+
+            if (strlen($phone) === 10 && ! $validator->errors()->has('phone')) {
+                $phoneTaken = InternshipApplication::query()
+                    ->where(fn ($q) => $q->where('phone', $phone)->orWhere('phone', 'like', '%'.$phone))
+                    ->exists();
+
+                if ($phoneTaken) {
+                    $validator->errors()->add('phone', 'This mobile number is already registered. Please use "Applicant Login" to check your application status.');
                 }
             }
         });

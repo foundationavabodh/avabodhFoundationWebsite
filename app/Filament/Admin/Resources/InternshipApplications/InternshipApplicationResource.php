@@ -4,6 +4,7 @@ namespace App\Filament\Admin\Resources\InternshipApplications;
 
 use App\Filament\Admin\Resources\InternshipApplications\Pages\EditInternshipApplication;
 use App\Filament\Admin\Resources\InternshipApplications\Pages\ListInternshipApplications;
+use App\Filament\Admin\Resources\InternshipApplications\RelationManagers\HistoriesRelationManager;
 use App\Filament\Admin\Resources\InternshipApplications\Schemas\InternshipApplicationForm;
 use App\Filament\Admin\Resources\InternshipApplications\Tables\InternshipApplicationsTable;
 use App\Models\InternshipApplication;
@@ -43,7 +44,7 @@ class InternshipApplicationResource extends Resource
     public static function getRelations(): array
     {
         return [
-            //
+            HistoriesRelationManager::class,
         ];
     }
 

@@ -4,10 +4,12 @@ namespace App\Http\Controllers;
 
 use App\Enums\InternshipStatus;
 use App\Http\Requests\StoreInternshipApplicationRequest;
+use App\Models\Applicant;
 use App\Models\Internship;
 use App\Models\InternshipApplication;
 use App\Models\InternshipDomain;
 use Illuminate\Http\RedirectResponse;
+use Illuminate\Support\Facades\DB;
 
 class InternshipController extends Controller
 {
@@ -76,25 +78,43 @@ class InternshipController extends Controller
             ? $request->validated('college_name_other')
             : $request->validated('college_name');
 
-        $application = InternshipApplication::create([
-            ...$request->safe()->only([
-                'internship_id',
-                'full_name',
-                'email',
-                'phone',
-                'preferred_domain_id',
-                'address',
-                'skills',
-            ]),
-            'college_name' => $collegeName,
-            'submitted_at' => now(),
-        ]);
+        // The application and its applicant login account are created together: if
+        // either fails, neither is saved (no half-registered applicant).
+        [$application, $accountOutcome] = DB::transaction(function () use ($request, $collegeName) {
+            // One account per email. Its password is the registered mobile number
+            // (stored hashed) -- see Applicant::forNewApplication() for how a repeat
+            // application from the same email is handled.
+            $registration = Applicant::forNewApplication(
+                $request->validated('full_name'),
+                $request->validated('email'),
+                $request->validated('phone'),
+            );
+
+            $application = InternshipApplication::create([
+                ...$request->safe()->only([
+                    'internship_id',
+                    'full_name',
+                    'email',
+                    'phone',
+                    'preferred_domain_id',
+                    'address',
+                    'skills',
+                ]),
+                'applicant_id' => $registration['applicant']?->id,
+                'college_name' => $collegeName,
+                'submitted_at' => now(),
+            ]);
+
+            return [$application, $registration['outcome']];
+        });
 
         return redirect()
             ->route('internships.index')
             ->with('applicationSubmitted', [
                 'application_id' => $application->application_id,
                 'internship_title' => $application->internship->title,
+                'login_email' => $application->email,
+                'account_outcome' => $accountOutcome,
             ]);
     }
 }

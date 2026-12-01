@@ -1,7 +1,10 @@
 <?php
 
 use App\Http\Controllers\ContactController;
+use App\Http\Controllers\ApplicantAccountController;
+use App\Http\Controllers\ApplicantAuthController;
 use App\Http\Controllers\InternshipController;
+use App\Http\Middleware\EnsureApplicantAuthenticated;
 use App\Http\Controllers\PartnerController;
 use App\Http\Controllers\PartnerRegistrationController;
 use App\Http\Controllers\ProjectController;
@@ -64,4 +67,19 @@ Route::prefix('internships')->name('internships.')->group(function () {
     Route::post('/apply', [InternshipController::class, 'store'])
         ->name('apply')
         ->middleware('throttle:10,1');
+});
+
+// Internship applicant login + account page (guard "applicant"; a separate account
+// system from the Filament admin -- see App\Models\Applicant). Login is throttled
+// per IP here and per email+IP inside the controller.
+Route::prefix('internships/applicant')->name('applicant.')->group(function () {
+    Route::get('/login', [ApplicantAuthController::class, 'showLogin'])->name('login');
+    Route::post('/login', [ApplicantAuthController::class, 'login'])
+        ->name('login.submit')
+        ->middleware('throttle:20,1');
+
+    Route::middleware(EnsureApplicantAuthenticated::class)->group(function () {
+        Route::get('/account', [ApplicantAccountController::class, 'show'])->name('account');
+        Route::post('/logout', [ApplicantAuthController::class, 'logout'])->name('logout');
+    });
 });

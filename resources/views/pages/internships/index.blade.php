@@ -32,7 +32,19 @@
                 <strong>Application submitted!</strong>
                 Thank you for applying to <em>{{ session('applicationSubmitted.internship_title') }}</em>.
                 Your application ID is <strong>{{ session('applicationSubmitted.application_id') }}</strong> --
-                please save it, you'll need it to check your application status.
+                please save it.
+                @if (session('applicationSubmitted.account_outcome') === 'mobile_mismatch')
+                    <br>
+                    Your application has been recorded, but it could not be linked to an applicant
+                    login automatically. Please contact us with your application ID and we'll
+                    sort it out.
+                @else
+                    <br>
+                    Track your application any time:
+                    <a href="{{ route('applicant.login') }}"><strong>Applicant Login</strong></a> with your
+                    email (<strong>{{ session('applicationSubmitted.login_email') }}</strong>) and the
+                    mobile number you registered with.
+                @endif
             </div>
         </div>
     @endif
@@ -165,7 +177,7 @@
                             </p>
 
                             @if ($errors->any())
-                                <div class="alert alert-danger">
+                                <div class="alert alert-danger" id="form-errors" role="alert">
                                     <ul class="mb-0">
                                         @foreach ($errors->all() as $error)
                                             <li>{{ $error }}</li>
@@ -333,6 +345,26 @@
             border-color: #dc3545 !important;
         }
 
+        /* Shown after a failed submit: the page jumps to the form and this box
+           pulses so the applicant sees straight away that something needs fixing. */
+        #form-errors {
+            scroll-margin-top: 120px;
+            border: 2px solid #dc3545;
+            font-weight: 600;
+        }
+        #form-errors.form-errors-flash {
+            animation: form-errors-pulse 1.2s ease-out 2;
+        }
+        @keyframes form-errors-pulse {
+            0%   { box-shadow: 0 0 0 0 rgba(220, 53, 69, .55); }
+            70%  { box-shadow: 0 0 0 14px rgba(220, 53, 69, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(220, 53, 69, 0); }
+        }
+        .from-box .form-clt input.is-invalid:focus,
+        .from-box .form-clt textarea.is-invalid:focus {
+            box-shadow: 0 0 0 .2rem rgba(220, 53, 69, .25);
+        }
+
     </style>
 @endpush
 
@@ -349,6 +381,22 @@
             const domainSelect = document.getElementById('preferred_domain_id');
             const domainSelectError = document.getElementById('domain-select-error');
             const domainRequired = {{ $domains->isNotEmpty() ? 'true' : 'false' }};
+
+            // After the server rejects a submission (e.g. email / mobile already
+            // registered) jump to the form's error box, highlight it and put the
+            // cursor in the first field that needs fixing.
+            const formErrors = document.getElementById('form-errors');
+            if (formErrors) {
+                window.addEventListener('load', function () {
+                    formErrors.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                    formErrors.classList.add('form-errors-flash');
+
+                    const firstBad = applicationForm.querySelector('input.is-invalid, textarea.is-invalid');
+                    if (firstBad) {
+                        setTimeout(function () { firstBad.focus({ preventScroll: true }); }, 600);
+                    }
+                });
+            }
 
             // "Apply Now" on an Open Positions card pre-selects that internship and
             // jumps to the form, instead of the applicant having to find it again
