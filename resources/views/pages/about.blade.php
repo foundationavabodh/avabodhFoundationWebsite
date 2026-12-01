@@ -310,7 +310,7 @@
                             </p>
                             <div class="faq-image wow slideInRight" data-wow-delay="100ms" data-wow-duration="2500ms">
                                 <img src="{{ asset('assets/img/home-1/faq.jpg') }}" alt="img">
-                                <a href="https://www.youtube.com/watch?v=Cn4G2lZ_g2I" class="video-btn ripple video-popup">
+                                <a href="https://www.youtube.com/watch?v=5RBPFVx6AXc" class="video-btn ripple video-popup">
                                     <i class="fa-solid fa-play"></i>
                                 </a>
                             </div>

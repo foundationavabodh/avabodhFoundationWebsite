@@ -153,7 +153,7 @@
                                                         <a href="{{ $slide->button_url ?: '#' }}" class="theme-btn border-btn">{{ $slide->button_text }} <i class="fa-solid fa-arrow-right-long"></i></a>
                                                     @endif
                                                     <span class="button-text">
-                                                        <a href="https://www.youtube.com/watch?v=Cn4G2lZ_g2I" class="video-btn ripple video-popup">
+                                                        <a href="https://www.youtube.com/watch?v=5RBPFVx6AXc" class="video-btn ripple video-popup">
                                                             <i class="fa-solid fa-play"></i></a>
                                                         <span class="ms-3">Video Playing Theme</span>
                                                     </span>
@@ -192,7 +192,7 @@
                                         <a href="{{ $slide->button_url ?: '#' }}" class="theme-btn border-btn">{{ $slide->button_text }} <i class="fa-solid fa-arrow-right-long"></i></a>
                                     @endif
                                     <span class="button-text">
-                                        <a href="https://www.youtube.com/watch?v=Cn4G2lZ_g2I" class="video-btn ripple video-popup">
+                                        <a href="https://www.youtube.com/watch?v=5RBPFVx6AXc" class="video-btn ripple video-popup">
                                             <i class="fa-solid fa-play"></i></a>
                                         <span class="ms-3">Video Playing Theme</span>
                                     </span>
@@ -218,7 +218,7 @@
                                 <div class="hero-button-item wow fadeInUp" data-wow-delay=".5s">
                                     <a href="{{ route('contact') }}" class="theme-btn border-btn">Join With Us <i class="fa-solid fa-arrow-right-long"></i></a>
                                     <span class="button-text">
-                                        <a href="https://www.youtube.com/watch?v=Cn4G2lZ_g2I" class="video-btn ripple video-popup">
+                                        <a href="https://www.youtube.com/watch?v=5RBPFVx6AXc" class="video-btn ripple video-popup">
                                             <i class="fa-solid fa-play"></i></a>
                                         <span class="ms-3">Video Playing Theme</span>
                                     </span>
@@ -616,7 +616,7 @@
                             <div class="cta-content">
                                 <div class="circle-image">
                                 <img src="{{ asset('assets/img/home-2/cta/circle.png') }}" alt="img">
-                                <a href="https://www.youtube.com/watch?v=Cn4G2lZ_g2I" class="video-btn video-popup">
+                                <a href="https://www.youtube.com/watch?v=5RBPFVx6AXc" class="video-btn video-popup">
                                     <i class="fa-solid fa-play"></i>
                                 </a>
                             </div>
